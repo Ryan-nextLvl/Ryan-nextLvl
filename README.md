@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nideadev.vercel.app"><img src="https://img.shields.io/badge/Site-nideadev.vercel.app-FF6B4A?style=flat-square" alt="Site da Nidea"></a>
+  <a href="https://nideadev.vercel.app"><img src="https://img.shields.io/badge/Site-nideadev.com.br-FF6B4A?style=flat-square" alt="Site da Nidea"></a>
   <a href="https://www.instagram.com/nidea.dev/"><img src="https://img.shields.io/badge/Instagram-@nidea.dev-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram da Nidea"></a>
   <a href="https://www.linkedin.com/in/radaxxx"><img src="https://img.shields.io/badge/LinkedIn-Ryan_Antunes-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/ryan.nextlvl/"><img src="https://img.shields.io/badge/Instagram-@ryan.nextlvl-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram pessoal"></a>

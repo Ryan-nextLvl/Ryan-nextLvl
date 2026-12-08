@@ -1,7 +1,7 @@
 <h1 align="center">Ryan Antunes</h1>
 
 <p align="center">
-  Desenvolvedor de software · fundador da <a href="https://nideadev.vercel.app"><b>Nidea</b></a>, estúdio digital
+  Desenvolvedor de software · fundador da <a href="https://nideadev.com.br"><b>Nidea</b></a>, estúdio digital
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## Sobre
 
-- Na **[Nidea](https://nideadev.vercel.app)** desenvolvo sites, sistemas sob medida e automações para empresas e
+- Na **[Nidea](https://nideadev.com.br)** desenvolvo sites, sistemas sob medida e automações para empresas e
   pequenos negócios. Do atendimento à publicação, quem faz sou eu.
 - Gosto de transformar problemas do dia a dia em ferramentas: pedido pelo WhatsApp, controle de vendas,
   robôs que tiram trabalho repetitivo das pessoas.
